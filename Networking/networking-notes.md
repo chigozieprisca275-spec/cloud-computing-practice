@@ -149,3 +149,8 @@ Every answer came from the DNS server at 172.19.80.1, which is the same address 
 Finally, `curl -I` returned HTTP/2 200 with the content type text/html and the server shown as cloudflare, so the website was reachable and responding normally.
 
 This practice taught me to read command output carefully and to check my own typing before assuming a command has failed.
+<img width="1815" height="697" alt="net 1" src="https://github.com/user-attachments/assets/1a57a232-98c3-47be-a85e-5e76e513538e" />
+<img width="1153" height="1078" alt="net 2" src="https://github.com/user-attachments/assets/a565125b-747c-467f-b3f9-5711c43e8bcc" />
+<img width="962" height="1080" alt="net 3" src="https://github.com/user-attachments/assets/6ec1ae56-8d5b-4011-944b-c10d57d2d900" />
+<img width="982" height="1080" alt="net 4" src="https://github.com/user-attachments/assets/c8ff4310-8e4b-462b-a042-9d88d2fb502c" />
+![Uploading net 5.png…]()
