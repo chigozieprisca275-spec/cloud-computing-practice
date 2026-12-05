@@ -1,6 +1,6 @@
 # Cloud Computing Practice
 
-This repository contains my cloud computing learning notes, hands-on exercises and projects.
+This repository contains my cloud computing learning notes, hands on exercises and projects.
 
 ## Topics Covered
 
