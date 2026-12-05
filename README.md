@@ -8,4 +8,4 @@ This repository contains my cloud computing learning notes, hands-on exercises a
 - Networking
 - Bash Scripting
 - Git and GitHub
-- AWS
+- Python
