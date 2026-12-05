@@ -191,3 +191,11 @@ I am continuing to practise repository organisation, branches, commits, and coll
 * Never upload passwords, access tokens, or private information.
 * Keep your repository organised.
 * Do not force push when you do not understand why a push was rejected.
+<img width="1920" height="1080" alt="git 1" src="https://github.com/user-attachments/assets/8b65caf2-efc6-4218-b835-3d56009cc396" />
+<img width="1920" height="1080" alt="git 2" src="https://github.com/user-attachments/assets/5df52b58-1978-40ea-8587-29e749bd609c" />
+<img width="1920" height="1080" alt="git 3" src="https://github.com/user-attachments/assets/2e1b87fc-de04-4347-a4b7-e09a725d8095" />
+<img width="1542" height="1077" alt="git 4" src="https://github.com/user-attachments/assets/a7c82f59-469c-4f0e-972e-79c49847a63d" />
+<img width="1920" height="1080" alt="git 5" src="https://github.com/user-attachments/assets/f704658b-753e-488b-9043-450f843c1ac2" />
+<img width="1642" height="1002" alt="git 6" src="https://github.com/user-attachments/assets/0e686742-6347-451d-8024-b1e3272832a7" />
+<img width="1917" height="1007" alt="git 7" src="https://github.com/user-attachments/assets/110652bc-30e8-4279-ba05-0852ff79b723" />
+<img width="1666" height="638" alt="git 8" src="https://github.com/user-attachments/assets/db657007-7fff-4416-b335-c6dd4080e93a" />
